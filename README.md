@@ -24,11 +24,15 @@ due-diligence memo of example #1).
 - **CoinGecko REST** — `GET /search/trending` and `/coins/markets` are
   wired in the client for market context (roadmap: category context for
   each surviving token).
-- With the complimentary **Analyst key** (see below), the same client
-  switches to the Pro host (`pro-api.coingecko.com`) and unlocks the
-  onchain **megafilter**, token top-holders and deeper history.
+- With the complimentary **Analyst key** claimed for this hackathon
+  (active until 31 Dec 2026), the same client switches CoinGecko REST
+  calls to the Pro host (`pro-api.coingecko.com`, header
+  `x-cg-pro-api-key`) for higher rate limits; onchain screening runs on
+  the GeckoTerminal endpoints above. Roadmap on the Pro plan: onchain
+  megafilter screening and token top-holder concentration.
 - Data is attributed to CoinGecko in every brief, per the attribution
-  guide. API keys are read from the environment only — never committed.
+  guide. API keys are read from the environment / a local `.env` only —
+  never committed (`.env` is gitignored; see `.env.example`).
 
 ## How Solana is used
 
@@ -60,58 +64,74 @@ it straight from this README.
 
 ## Run it
 
+Prerequisites: **Python 3.11+** and an internet connection (Solana RPC +
+CoinGecko). Nothing to `pip install` — standard library only.
+
 ```bash
+git clone https://github.com/kalovanta/long-tail-scout.git
+cd long-tail-scout
 python3 agent/scout.py                    # live: 2 pages of new pools
 python3 agent/scout.py --pages 3 --min-liquidity 5000 --min-tx 25
 python3 agent/scout.py --offline-sample   # no network: bundled snapshot
-# optional, after claiming hackathon access:
-export COINGECKO_API_KEY=<your key>       # see .env.example
 ```
 
-## What works now (verified 2026-12-06)
+Optional — use a CoinGecko Analyst/Pro key (Pro REST host, higher rate
+limits):
 
-- Live end-to-end run: fetched 40 fresh Solana pools, verified mints
-  on-chain, screened them (sample outcome: 1 watch, 39 dropped — most
-  new pools fail the $10k liquidity floor within minutes of creation,
-  which is the point), and wrote `output/brief.md` + `brief.json`.
-- On-chain verification confirmed against real mints (e.g. supply and
+```bash
+cp .env.example .env   # then paste your key into .env
+python3 agent/scout.py # the key is loaded from .env automatically
+```
+
+Output lands in `output/brief.md` (human-readable) and
+`output/brief.json` (machine-readable, full reason trail).
+
+## What works now (verified 2026-12-08)
+
+- Live end-to-end run on 2026-12-08 (13:05 UTC; the brief from this
+  exact run is in `output/`): fetched **40 fresh Solana pools** (both
+  pages served **live**, not cache), verified all 40 candidate mints
+  on-chain via Solana RPC, screened them — **0 pass, 3 watch,
+  37 dropped** — and wrote `output/brief.md` + `brief.json`.
+  36 of the 37 drops failed the $10k liquidity floor within minutes of
+  pool creation, which is exactly the long-tail problem this agent
+  exists to surface. The three survivors (ROOJNG/SOL, score 47.8;
+  CASH/SOL, 42.9; SPACEDOG/SOL, 35.8) each earned the full 20
+  authority points: mint and freeze authorities read **renounced**
+  directly from the mint accounts.
+- Sample terminal output from that run:
+
+  ```
+  $ python3 agent/scout.py
+  screened=40 pass=0 watch=3 drop=37
+  brief -> output/brief.md
+  ```
+
+- On-chain verification confirmed against real mints (supply and
   renounced mint/freeze authorities read correctly for Token-2022
   mints), with RPC retry/backoff and an honest "check unavailable"
   state — the brief never claims "renounced" without data.
-- Offline mode reproduces a run from the bundled live snapshot.
+- Offline mode reproduces a run from the bundled live snapshot
+  (`--offline-sample`, verified in a clean environment).
+- The claimed **Analyst key** is configured (local `.env` only) and the
+  client is verified to select the Pro host when it is present.
+- **Demo video:** `demo.mp4` in this project — a narrated walkthrough
+  of a real end-to-end run (no mock data).
 
-## What's blocked on the API claim
+## Status & remaining steps
 
-The complimentary **Analyst key** (500k calls / 500 RPM, free until
-31 Dec 2026) unlocks: onchain **megafilter** screening (filter server-
-side instead of page-by-page), **top-holder concentration** (the one
-due-diligence signal the free path can't provide), deeper pool history
-for survival-rate scoring, and WebSocket streaming for a watch mode.
-The client already supports the key; only the key itself is missing.
-
-## Remaining steps
-
-**User-side (only the user can do these):**
-1. Create / sign in to a **Superteam Earn** profile (needed for the
-   claim form and for the final submission).
-2. Submit the **CoinGecko Analyst claim form** (Tally) **by 12 Dec
-   2026, 23:59 UTC (13 Dec 06:59 WIB)**: fields are email (the key is
-   emailed there), name, Superteam Earn profile link, country of
-   residence; X handle and GitHub URL optional.
-   Form: https://tally.so/r/4arjxO
-3. When the key arrives by email, hand it over for local setup (it is
-   stored only in a local `.env`, never committed).
-4. Submit the finished project on Superteam Earn before **15 Dec
-   2026, 23:59 UTC**, from the same Earn account.
-
-**Agent-side (will be done once the key lands / on request):**
-- Switch the client to Pro endpoints; add megafilter screening +
-  top-holder concentration to the score.
-- Add pool survival tracking (re-check yesterday's pools: still liquid?)
+- ✅ CoinGecko Analyst claim submitted and key received (Analyst plan,
+  free until 31 Dec 2026); key lives only in a local, gitignored
+  `.env`.
+- ✅ Public GitHub repo published; agent runs live end-to-end; demo
+  video recorded.
+- **Remaining (account-holder only):** upload `demo.mp4` (YouTube/Loom)
+  for the submission's video link, and submit the project on
+  **Superteam Earn** before **15 Dec 2026, 23:59 UTC** from the
+  holder's Earn account. Draft submission answers: `SUBMISSION.md`.
+- Roadmap: Pro onchain megafilter screening, top-holder concentration
+  in the score, pool survival tracking (re-check yesterday's pools),
   and a scheduled daily-brief mode.
-- Publish the public GitHub repo, record the ≤3-minute demo video
-  script/walkthrough, add screenshots to this README, and prepare the
-  Earn submission text (link, repo, video, README sections above).
 
 ## Scoring summary
 

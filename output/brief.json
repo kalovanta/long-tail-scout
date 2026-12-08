@@ -1,664 +1,29 @@
 {
-  "generated_at": "2026-12-06 15:54 UTC",
+  "generated_at": "2026-12-08 13:05 UTC",
   "results": [
     {
       "verdict": "DROP",
       "score": 0.0,
       "reasons": [
-        "liquidity $1,261 < floor $10,000"
+        "liquidity $1,580 < floor $10,000"
       ],
       "metrics": {
-        "pool": "MUDEATER / SOL",
-        "address": "4QbyNMPA8CsYRkiEVY7iH6iGBUSXvBpHgXLfBZUFn5TR",
+        "pool": "XAI / SOL",
+        "address": "AoDSRDKowyedrkPg7GgqWkWBrxFemvDQDrtm1S4FMJNy",
         "dex": "pump-fun",
-        "base_token": "EXEYazdfaChnedMF1YTD5feTkKMqDwbwvvnCAiiKpump",
-        "price_usd": 2.158806436394607e-07,
-        "liquidity_usd": 1260.5246,
-        "volume_24h_usd": 21.2802375081,
-        "tx_24h": 15.0,
-        "buys_24h": 5.0,
-        "sells_24h": 10.0,
-        "fdv_usd": 670.1035054,
-        "age_hours": 0.025566701666666667,
-        "created_at": "2026-12-06T15:51:42Z"
-      },
-      "mint": {
-        "address": "EXEYazdfaChnedMF1YTD5feTkKMqDwbwvvnCAiiKpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $2,828 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "DUEL / WBTC",
-        "address": "5PiCwNPHf8bUvpPhHa6xrgwjL1hYmKuq78qEuz5SunnQ",
-        "dex": "pump-fun",
-        "base_token": "4ZtAPrYmdWLgtCNrHS9Bswxmvzg6yYBgkPd3no8Lpump",
-        "price_usd": 3.74639017249134e-06,
-        "liquidity_usd": 2828.2823,
-        "volume_24h_usd": 1102.7182269323,
-        "tx_24h": 19.0,
-        "buys_24h": 12.0,
-        "sells_24h": 7.0,
-        "fdv_usd": 3746.390172,
-        "age_hours": 0.026464521944444444,
-        "created_at": "2026-12-06T15:51:40Z"
-      },
-      "mint": {
-        "address": "4ZtAPrYmdWLgtCNrHS9Bswxmvzg6yYBgkPd3no8Lpump",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,356 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "Clavicular / SOL",
-        "address": "DVvvTJSi2P5XkZByAg5exV2peqjxG9TP2SyU8cys27k4",
-        "dex": "meteora-damm-v2",
-        "base_token": "DWd9hStXhtshNeR9DAGhVRDL8ctParBehjbidTeLWDTz",
-        "price_usd": 5.3262795248930116e-05,
-        "liquidity_usd": 1356.2754,
-        "volume_24h_usd": 46.2366628706,
-        "tx_24h": 6.0,
-        "buys_24h": 4.0,
-        "sells_24h": 2.0,
-        "fdv_usd": 52526.57208,
-        "age_hours": 0.028446416666666665,
-        "created_at": "2026-12-06T15:51:34Z"
-      },
-      "mint": {
-        "address": "DWd9hStXhtshNeR9DAGhVRDL8ctParBehjbidTeLWDTz",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,793 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "SOL2.0 / SOL",
-        "address": "3MiHN7agTyG1ZkJY2W9krxnW3N9bPA9GYdNqtF9n7Uid",
-        "dex": "pump-fun",
-        "base_token": "5EHhN7giEyRnrFnqzuE3ceZRQMyM5htLFWGDHSp2pump",
-        "price_usd": 2.1223366114250475e-05,
-        "liquidity_usd": 1792.6335,
-        "volume_24h_usd": 4658.8687376621,
-        "tx_24h": 8.0,
-        "buys_24h": 7.0,
-        "sells_24h": 1.0,
-        "fdv_usd": 21074.29627,
-        "age_hours": 0.028861663611111112,
-        "created_at": "2026-12-06T15:51:34Z"
-      },
-      "mint": {
-        "address": "5EHhN7giEyRnrFnqzuE3ceZRQMyM5htLFWGDHSp2pump",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,382 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "OLJOGI / SOL",
-        "address": "2QoawqUa5SGLi1Ux693ArwEMnUkVPPqACd9trdYCT3ui",
-        "dex": "pump-fun",
-        "base_token": "CRbKf1xoM7rENWaZ6PKgYuTswem1ujo1hmM6M85HzjUg",
-        "price_usd": 1.7291462403284797e-06,
-        "liquidity_usd": 1381.9731,
-        "volume_24h_usd": 615.650122572,
-        "tx_24h": 8.0,
-        "buys_24h": 3.0,
-        "sells_24h": 5.0,
-        "fdv_usd": 1741.672691,
-        "age_hours": 0.030593880277777777,
-        "created_at": "2026-12-06T15:51:29Z"
-      },
-      "mint": {
-        "address": "CRbKf1xoM7rENWaZ6PKgYuTswem1ujo1hmM6M85HzjUg",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,576 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "ULTRA / SOL",
-        "address": "C5rJSNMH3TWoRnoqFiUXi1fpAWzVGAD9Cu6xkadfWNkT",
-        "dex": "pump-fun",
-        "base_token": "6c4vqLh7B59hxbBQHWQuLZwDXLSyPsNAtoCdvDsEpump",
-        "price_usd": 1.9898760454372613e-06,
-        "liquidity_usd": 1576.3918,
-        "volume_24h_usd": 17.1783744981,
-        "tx_24h": 1.0,
-        "buys_24h": 0.0,
-        "sells_24h": 1.0,
-        "fdv_usd": 3979.75209,
-        "age_hours": 0.030932531666666666,
-        "created_at": "2026-12-06T15:51:29Z"
-      },
-      "mint": {
-        "address": "6c4vqLh7B59hxbBQHWQuLZwDXLSyPsNAtoCdvDsEpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $4,440 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "BAPBACK / SOL",
-        "address": "HHBF5cz9nJEJj8rT8MwMo8kFidM54uNAEWdioDPts5vY",
-        "dex": "pump-fun",
-        "base_token": "N3EP66nCQGiB2o5Ndz97PwQeafs79RGc6ZhNfMnpump",
-        "price_usd": 1.760103189946611e-06,
-        "liquidity_usd": 4440.2455,
-        "volume_24h_usd": 3023.1290944849,
-        "tx_24h": 24.0,
-        "buys_24h": 18.0,
-        "sells_24h": 6.0,
-        "fdv_usd": 11677.37864,
-        "age_hours": 0.03337419166666667,
-        "created_at": "2026-12-06T15:51:22Z"
-      },
-      "mint": {
-        "address": "N3EP66nCQGiB2o5Ndz97PwQeafs79RGc6ZhNfMnpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,388 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "inbox / SOL",
-        "address": "AoGUK6npfvoY22mmGo5VuHniP1W6fgJad7fhDGjBoLGj",
-        "dex": "pump-fun",
-        "base_token": "3dUQgcudY3fBnS14g28o5iQvgCjEBqgWBXheNF7Bpump",
-        "price_usd": 1.7335842225230549e-06,
-        "liquidity_usd": 1387.8744,
-        "volume_24h_usd": 36.873270786,
-        "tx_24h": 5.0,
-        "buys_24h": 3.0,
-        "sells_24h": 2.0,
-        "fdv_usd": 1733.584223,
-        "age_hours": 0.03651518861111111,
-        "created_at": "2026-12-06T15:51:12Z"
-      },
-      "mint": {
-        "address": "3dUQgcudY3fBnS14g28o5iQvgCjEBqgWBXheNF7Bpump",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,750 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "JDAWG / SOL",
-        "address": "4KtQMHhD1i2fNA228RE146k29j3SQjnGEjgRp7tD8YBH",
-        "dex": "pump-fun",
-        "base_token": "3HW9whJBv2xf4NRKZZiQN4BKmvR4hHbtbsaxvtW1pump",
-        "price_usd": 1.2500654668444236e-06,
-        "liquidity_usd": 1749.7451,
-        "volume_24h_usd": 584.1410328047,
-        "tx_24h": 8.0,
-        "buys_24h": 4.0,
-        "sells_24h": 4.0,
-        "fdv_usd": 1912.0517662,
-        "age_hours": 0.03883496916666667,
-        "created_at": "2026-12-06T15:51:05Z"
-      },
-      "mint": {
-        "address": "3HW9whJBv2xf4NRKZZiQN4BKmvR4hHbtbsaxvtW1pump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,396 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "ch / SOL",
-        "address": "FsukmcAmU3oGzhjV4EwPgpzYrVgCPSYtVTxaqTQ6FpaE",
-        "dex": "pump-fun",
-        "base_token": "4ChJ7Nz9CJsh8iXh1nk3RBD4GXLBNRf9dtZUZFffpump",
-        "price_usd": 8.361838364522635e-07,
-        "liquidity_usd": 1395.5629,
-        "volume_24h_usd": 344.1510283811,
-        "tx_24h": 79.0,
-        "buys_24h": 41.0,
-        "sells_24h": 38.0,
-        "fdv_usd": 1133.2452734,
-        "age_hours": 0.0394704875,
-        "created_at": "2026-12-06T15:51:04Z"
-      },
-      "mint": {
-        "address": "4ChJ7Nz9CJsh8iXh1nk3RBD4GXLBNRf9dtZUZFffpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $2,720 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "DUEL / WBTC",
-        "address": "C2wdqSVYurj1sK7UkhuGKFzcWFGvvAveiRtFvdJf28fY",
-        "dex": "pump-fun",
-        "base_token": "EywzWuogB5knMazhqQbjutb7LzSB1FEdVZ8EzGTL79ZS",
-        "price_usd": 2.8056060168141847e-06,
-        "liquidity_usd": 2720.2214,
-        "volume_24h_usd": 2194.0231445577,
-        "tx_24h": 66.0,
-        "buys_24h": 44.0,
-        "sells_24h": 22.0,
-        "fdv_usd": 3419.400329,
-        "age_hours": 0.04151260611111111,
-        "created_at": "2026-12-06T15:50:58Z"
-      },
-      "mint": {
-        "address": "EywzWuogB5knMazhqQbjutb7LzSB1FEdVZ8EzGTL79ZS",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,533 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "AMD / SOL",
-        "address": "6nxykehdRAm8hFizzXCLEUhkYq5WbtKwy31Gb3nQx8qR",
-        "dex": "pump-fun",
-        "base_token": "CowngBw6zYpZkn6CEzJkAHRUKuAytCdeAK8Ce3dM8NsC",
-        "price_usd": 1.8304794850318197e-06,
-        "liquidity_usd": 1532.5492,
-        "volume_24h_usd": 12.1881706161,
-        "tx_24h": 2.0,
-        "buys_24h": 1.0,
-        "sells_24h": 1.0,
-        "fdv_usd": 1941.437548,
-        "age_hours": 0.042989757777777776,
-        "created_at": "2026-12-06T15:50:54Z"
-      },
-      "mint": {
-        "address": "CowngBw6zYpZkn6CEzJkAHRUKuAytCdeAK8Ce3dM8NsC",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $2,106 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "dickduck / SOL",
-        "address": "AgVcThBcWotxEkb7t5zwmgwPc9FGKSrMSzukuR32no3e",
-        "dex": "pump-fun",
-        "base_token": "EdzN4qL4F2TcCgNFEwWZ7Zkz7GR8qBWF5LkGpeNJpump",
-        "price_usd": 3.4356856129915887e-06,
-        "liquidity_usd": 2105.6831,
-        "volume_24h_usd": 1074.6147619781,
-        "tx_24h": 43.0,
-        "buys_24h": 34.0,
-        "sells_24h": 9.0,
-        "fdv_usd": 3596.928384,
-        "age_hours": 0.04386249444444444,
-        "created_at": "2026-12-06T15:50:52Z"
-      },
-      "mint": {
-        "address": "EdzN4qL4F2TcCgNFEwWZ7Zkz7GR8qBWF5LkGpeNJpump",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $2,777 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "lptp / SOL",
-        "address": "BNv2pyq9Mo8BnYzjAy8RUDduDcMW5HqqmK7prZRCuYER",
-        "dex": "pump-fun",
-        "base_token": "3ryPk5SAES1LZcJ9tYMtHHPDxUcDuEo9CLSAWUcfpump",
-        "price_usd": 2.587759253775661e-06,
-        "liquidity_usd": 2776.6361,
-        "volume_24h_usd": 132.5880146818,
-        "tx_24h": 6.0,
-        "buys_24h": 4.0,
-        "sells_24h": 2.0,
-        "fdv_usd": 5175.518508,
-        "age_hours": 0.0443366275,
-        "created_at": "2026-12-06T15:50:52Z"
-      },
-      "mint": {
-        "address": "3ryPk5SAES1LZcJ9tYMtHHPDxUcDuEo9CLSAWUcfpump",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,379 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "YEJI / SOL",
-        "address": "CJdbcZP6UDR9YMMZJr62vUG7QW3vYejNt2miUApiueYA",
-        "dex": "pump-fun",
-        "base_token": "HVygTns6oTZa9kiLgcAFYy9PqgfbWd7KuHbp7QLcpump",
-        "price_usd": 1.7393064739922484e-06,
-        "liquidity_usd": 1379.4452,
-        "volume_24h_usd": 15.2037381017,
-        "tx_24h": 1.0,
-        "buys_24h": 1.0,
-        "sells_24h": 0.0,
-        "fdv_usd": 1739.306474,
-        "age_hours": 0.04476508444444444,
-        "created_at": "2026-12-06T15:50:52Z"
-      },
-      "mint": {
-        "address": "HVygTns6oTZa9kiLgcAFYy9PqgfbWd7KuHbp7QLcpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,258 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "$CAT / SOL",
-        "address": "H1vUqmGyvAwE7RXF9brgepnTPxLvs58iMpRqEp4dVwbj",
-        "dex": "pump-fun",
-        "base_token": "5rismg2ZubkfBADqv97ps4PSQHk3Y54Vot9BRyAMpump",
-        "price_usd": 5.716544904597653e-07,
-        "liquidity_usd": 1258.0987,
-        "volume_24h_usd": 18.6209527215,
-        "tx_24h": 13.0,
-        "buys_24h": 5.0,
-        "sells_24h": 8.0,
-        "fdv_usd": 1493.7396914,
-        "age_hours": 0.04567852611111111,
-        "created_at": "2026-12-06T15:50:50Z"
-      },
-      "mint": {
-        "address": "5rismg2ZubkfBADqv97ps4PSQHk3Y54Vot9BRyAMpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,777 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "MUDEATER / SOL",
-        "address": "GXL3uDA2Sp518eLiVTLwMhmvapWiikyTThZVb1y4PhpX",
-        "dex": "pump-fun",
-        "base_token": "8z9zoDo92VN1AUfAqYzcswcE7NWMFhKHNp9qEVBEpump",
-        "price_usd": 2.2408957107727858e-06,
-        "liquidity_usd": 1776.816,
-        "volume_24h_usd": 24.6027876509,
-        "tx_24h": 13.0,
-        "buys_24h": 7.0,
-        "sells_24h": 6.0,
-        "fdv_usd": 4481.791422,
-        "age_hours": 0.04603331388888889,
-        "created_at": "2026-12-06T15:50:50Z"
-      },
-      "mint": {
-        "address": "8z9zoDo92VN1AUfAqYzcswcE7NWMFhKHNp9qEVBEpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "WATCH",
-      "score": 23.3,
-      "reasons": [
-        "liquidity $28,898 (+3)",
-        "169 tx/24h (+3)",
-        "buy share 66% (+15)",
-        "pool age 0.0h (+2)",
-        "mint authority check unavailable (RPC)"
-      ],
-      "metrics": {
-        "pool": "mimi / SOL",
-        "address": "Hgmq7tdMdU8h3aAvt2pDKAkLq1U4oASs2cmLVeXkyMDa",
-        "dex": "meteora-damm-v2",
-        "base_token": "H4JTQ2VzHKZf62b7xFVaPnhCVb6uTAwgtt4dTMDaeyCZ",
-        "price_usd": 6.420871637283721e-09,
-        "liquidity_usd": 28898.1884,
-        "volume_24h_usd": 19727.723683325,
-        "tx_24h": 169.0,
-        "buys_24h": 111.0,
-        "sells_24h": 58.0,
-        "fdv_usd": 15432.37407,
-        "age_hours": 0.0467049125,
-        "created_at": "2026-12-06T15:50:49Z"
-      },
-      "mint": {
-        "address": "H4JTQ2VzHKZf62b7xFVaPnhCVb6uTAwgtt4dTMDaeyCZ",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,705 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "1fy / SOL",
-        "address": "GNCP4bZdEPtc21b8UpCWuskUiv9728vXhbfHDjZv4dvp",
-        "dex": "pump-fun",
-        "base_token": "3cXpze4zzpSWdjKgpAnNAiQw8saQ2Ze8cHb13BSYpump",
-        "price_usd": 7.462731212011565e-06,
-        "liquidity_usd": 1704.6149,
-        "volume_24h_usd": 145.7551844095,
-        "tx_24h": 53.0,
-        "buys_24h": 32.0,
-        "sells_24h": 21.0,
-        "fdv_usd": 13375.968382,
-        "age_hours": 0.04787281027777778,
-        "created_at": "2026-12-06T15:50:46Z"
-      },
-      "mint": {
-        "address": "3cXpze4zzpSWdjKgpAnNAiQw8saQ2Ze8cHb13BSYpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $929 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "FHC / SOL",
-        "address": "Gx7coTRUWpG1aRY7sYz6ZcA3cRUXDQFqNuoiuH7cc6Lq",
-        "dex": "pump-fun",
-        "base_token": "Ahr3rS1z9yqS1sTnJgqGsPokPTMM3epdkFTAVUcMpump",
-        "price_usd": 1.3712673133006321e-06,
-        "liquidity_usd": 928.9814,
-        "volume_24h_usd": 156.7964850895,
-        "tx_24h": 43.0,
+        "base_token": "2Q2VEWVQxRY4Wshpiuk9YFVc7HMypfoGfir4u1vxpump",
+        "price_usd": 5.350628477537135e-07,
+        "liquidity_usd": 1580.4675,
+        "volume_24h_usd": 63.0647305577,
+        "tx_24h": 41.0,
         "buys_24h": 22.0,
-        "sells_24h": 21.0,
-        "fdv_usd": 2742.146916,
-        "age_hours": 0.04819134694444444,
-        "created_at": "2026-12-06T15:50:46Z"
+        "sells_24h": 19.0,
+        "fdv_usd": 1949.8743098,
+        "age_hours": 0.038791625555555556,
+        "created_at": "2026-12-08T13:03:14Z"
       },
       "mint": {
-        "address": "Ahr3rS1z9yqS1sTnJgqGsPokPTMM3epdkFTAVUcMpump",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $3,194 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "SI / SOL",
-        "address": "44YbeNYotrKexcDToP9B3wWrMH1M3XRnv4WQ4RDdKt73",
-        "dex": "pump-fun",
-        "base_token": "FLMmmHzNCf3e1DnjohyYTj6MXgLyain95hsjWL1dpump",
-        "price_usd": 3.5860282246868827e-06,
-        "liquidity_usd": 3194.2683,
-        "volume_24h_usd": 323.4725910503,
-        "tx_24h": 42.0,
-        "buys_24h": 26.0,
-        "sells_24h": 16.0,
-        "fdv_usd": 6500.355848,
-        "age_hours": 0.051602828333333337,
-        "created_at": "2026-12-06T15:50:35Z"
-      },
-      "mint": {
-        "address": "FLMmmHzNCf3e1DnjohyYTj6MXgLyain95hsjWL1dpump",
+        "address": "2Q2VEWVQxRY4Wshpiuk9YFVc7HMypfoGfir4u1vxpump",
         "found": true,
         "is_token_mint": true,
         "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
@@ -674,362 +39,25 @@
       "verdict": "DROP",
       "score": 0.0,
       "reasons": [
-        "liquidity $2,600 < floor $10,000"
+        "liquidity $2,403 < floor $10,000"
       ],
       "metrics": {
-        "pool": "Clavicular / SOL",
-        "address": "CeGYSEV7nTNQgADF96pbagmC5MM5pUb4USHnWFdvmxqT",
+        "pool": "MIM / SOL",
+        "address": "8d22sG8RrWE491e4XTEGYHZLzZ5H7PsqCDjqSf23GYMv",
         "dex": "meteora-damm-v2",
-        "base_token": "AVGNw75QRwSQddydVNyph1heWSfSiJRY239PGLs381ck",
-        "price_usd": 5.654404905944721e-05,
-        "liquidity_usd": 2600.3777,
-        "volume_24h_usd": 1812.0143606105,
-        "tx_24h": 109.0,
-        "buys_24h": 62.0,
-        "sells_24h": 47.0,
-        "fdv_usd": 56827.29392,
-        "age_hours": 0.052034049444444445,
-        "created_at": "2026-12-06T15:50:35Z"
+        "base_token": "5p9iNLQp5FqpETZY3TvdNWSM4jjGAJve3EQcqBRDniJc",
+        "price_usd": 9.516051270312766e-05,
+        "liquidity_usd": 2403.1951,
+        "volume_24h_usd": 54.7085762002,
+        "tx_24h": 13.0,
+        "buys_24h": 10.0,
+        "sells_24h": 3.0,
+        "fdv_usd": 95156.44919,
+        "age_hours": 0.03926180444444445,
+        "created_at": "2026-12-08T13:03:13Z"
       },
       "mint": {
-        "address": "AVGNw75QRwSQddydVNyph1heWSfSiJRY239PGLs381ck",
-        "found": false,
-        "error": "Remote end closed connection without response"
-      }
-    },
-    {
-      "verdict": "WATCH",
-      "score": 44.0,
-      "reasons": [
-        "liquidity $26,752 (+3)",
-        "247 tx/24h (+4)",
-        "buy share 64% (+15)",
-        "pool age 0.1h (+2)",
-        "authorities renounced score (+20)"
-      ],
-      "metrics": {
-        "pool": "Blip / SOL",
-        "address": "BGuPh6oCiqWXpxSh6ME2rQJTJbkqD6Yo3JyPvbNXbwpw",
-        "dex": "meteora-damm-v2",
-        "base_token": "41rKbiuTvR4qqhZpHS3qYy28RYHVVXQtHS92BTh97C7F",
-        "price_usd": 1.5184706922568613e-05,
-        "liquidity_usd": 26751.8046,
-        "volume_24h_usd": 25673.833403294,
-        "tx_24h": 247.0,
-        "buys_24h": 159.0,
-        "sells_24h": 88.0,
-        "fdv_usd": 15228.73044,
-        "age_hours": 0.05270606805555556,
-        "created_at": "2026-12-06T15:50:34Z"
-      },
-      "mint": {
-        "address": "41rKbiuTvR4qqhZpHS3qYy28RYHVVXQtHS92BTh97C7F",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,378 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "Jesus / SOL",
-        "address": "7KTsrgdcUFab9n1nek5h5BkM7HBjH8aT4w9G48Gi2qBW",
-        "dex": "pump-fun",
-        "base_token": "3gHWi4HawAnB1QbPy2TV2uALNLWq3L4AH2P1jDEgpump",
-        "price_usd": 1.7380387902566358e-06,
-        "liquidity_usd": 1377.9089,
-        "volume_24h_usd": 2782.3977253033,
-        "tx_24h": 44.0,
-        "buys_24h": 22.0,
-        "sells_24h": 22.0,
-        "fdv_usd": 1738.03879,
-        "age_hours": 0.05416947305555555,
-        "created_at": "2026-12-06T15:50:30Z"
-      },
-      "mint": {
-        "address": "3gHWi4HawAnB1QbPy2TV2uALNLWq3L4AH2P1jDEgpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,730 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "1fy / SOL",
-        "address": "7axRAnpzHHZ1CJ1RHY7EBRCm3qEpP2mwpMa7o58gYkvm",
-        "dex": "pump-fun",
-        "base_token": "E7SQufZaWk41MjeREyY9fDm4otJNEZ3FDMvmTeNjpump",
-        "price_usd": 2.190987273680385e-06,
-        "liquidity_usd": 1729.5513,
-        "volume_24h_usd": 110.594561298,
-        "tx_24h": 23.0,
-        "buys_24h": 13.0,
-        "sells_24h": 10.0,
-        "fdv_usd": 4381.974548,
-        "age_hours": 0.05491173416666666,
-        "created_at": "2026-12-06T15:50:29Z"
-      },
-      "mint": {
-        "address": "E7SQufZaWk41MjeREyY9fDm4otJNEZ3FDMvmTeNjpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,805 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "QDOGE / NVDAx",
-        "address": "8GodFGQ7zBZD9JqYnmTS7tpCoyS6mW6U5EpWL6YKsywf",
-        "dex": "stonkfun",
-        "base_token": "7qAZgXqMC82BaHSLa4Bi5gg44EqmmnTs8X7hymsC8rD5",
-        "price_usd": 1.7534284218534269e-06,
-        "liquidity_usd": 1805.1738,
-        "volume_24h_usd": 58.6888647032,
-        "tx_24h": 2.0,
-        "buys_24h": 2.0,
-        "sells_24h": 0.0,
-        "fdv_usd": 1805.645809,
-        "age_hours": 0.05534140888888889,
-        "created_at": "2026-12-06T15:50:29Z"
-      },
-      "mint": {
-        "address": "7qAZgXqMC82BaHSLa4Bi5gg44EqmmnTs8X7hymsC8rD5",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $177 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "$SILLY / SOL",
-        "address": "BFpcNYdsd5xsP83sUcSo8ty42UkPqy6x9yksWM5HQr6r",
-        "dex": "pump-fun",
-        "base_token": "G82aRFpT7LpeL8LjvEPjnYUiqkCxo3XKbT55Yguopump",
-        "price_usd": 1.666115649432914e-07,
-        "liquidity_usd": 176.7218,
-        "volume_24h_usd": 390.284788983,
-        "tx_24h": 83.0,
-        "buys_24h": 41.0,
-        "sells_24h": 42.0,
-        "fdv_usd": 533.2497824,
-        "age_hours": 0.05770352861111111,
-        "created_at": "2026-12-06T15:50:22Z"
-      },
-      "mint": {
-        "address": "G82aRFpT7LpeL8LjvEPjnYUiqkCxo3XKbT55Yguopump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $785 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "ch / SOL",
-        "address": "J1DyKgR5creQegEYmSiGsGWqMSACuUshtoUc1Q5Kds3C",
-        "dex": "pump-fun",
-        "base_token": "AQzPPqZkh21XxFwLtkqURnwXBWTdky7ygZ7Sq7zwpump",
-        "price_usd": 1.3255987775648034e-06,
-        "liquidity_usd": 785.1307,
-        "volume_24h_usd": 225.2993540665,
-        "tx_24h": 48.0,
-        "buys_24h": 28.0,
-        "sells_24h": 20.0,
-        "fdv_usd": 2651.197556,
-        "age_hours": 0.05969848944444444,
-        "created_at": "2026-12-06T15:50:16Z"
-      },
-      "mint": {
-        "address": "AQzPPqZkh21XxFwLtkqURnwXBWTdky7ygZ7Sq7zwpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $4,852 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "NOTHING / SOL",
-        "address": "9MXSy8gRTk2aQrj3yQbFXbAdeuh22FcS8cWdRsg7b53V",
-        "dex": "pump-fun",
-        "base_token": "2nheDhEh1e8xeCWVkWVecMq8mHv761VVUAFmxbFrpump",
-        "price_usd": 8.867562435357466e-06,
-        "liquidity_usd": 4852.2307,
-        "volume_24h_usd": 195.7012517683,
-        "tx_24h": 82.0,
-        "buys_24h": 48.0,
-        "sells_24h": 34.0,
-        "fdv_usd": 15857.634542,
-        "age_hours": 0.06059052861111111,
-        "created_at": "2026-12-06T15:50:14Z"
-      },
-      "mint": {
-        "address": "2nheDhEh1e8xeCWVkWVecMq8mHv761VVUAFmxbFrpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $546 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "firefox / SOL",
-        "address": "83wHt8AznWcJZmZsBsmcznYyQRhatZrxka2eLcRQxgiD",
-        "dex": "pump-fun",
-        "base_token": "AS8sn1iFmkcTbdxRxPd4aY9S9Br2AQBvzx5vi2v4pump",
-        "price_usd": 4.085945173725405e-06,
-        "liquidity_usd": 546.1127,
-        "volume_24h_usd": 261.920089406,
-        "tx_24h": 76.0,
-        "buys_24h": 43.0,
-        "sells_24h": 33.0,
-        "fdv_usd": 1289.4881492,
-        "age_hours": 0.06146255472222222,
-        "created_at": "2026-12-06T15:50:12Z"
-      },
-      "mint": {
-        "address": "AS8sn1iFmkcTbdxRxPd4aY9S9Br2AQBvzx5vi2v4pump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $4,252 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "LMAO / SOL",
-        "address": "3fdogotaM5UDxYvCRQC34gW8cNRFs7BFPpUfYz2tsVVq",
-        "dex": "pump-fun",
-        "base_token": "HNSyH6j1oHXUQ1fHEry1p9sMCoNK536ccruweyzgpump",
-        "price_usd": 5.491997099893345e-06,
-        "liquidity_usd": 4252.4668,
-        "volume_24h_usd": 157.3651955036,
-        "tx_24h": 21.0,
-        "buys_24h": 16.0,
-        "sells_24h": 5.0,
-        "fdv_usd": 10983.9942,
-        "age_hours": 0.06274608166666668,
-        "created_at": "2026-12-06T15:50:09Z"
-      },
-      "mint": {
-        "address": "HNSyH6j1oHXUQ1fHEry1p9sMCoNK536ccruweyzgpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $4,321 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "Clash / SOL",
-        "address": "4hNiQLRAC4wgm1CAiZY6c7bGEFveQSVkAmPpSC7FeyNh",
-        "dex": "raydium-launchlab",
-        "base_token": "ENray4fo2eeDE6ZEqtRSNCXRA2g4M92cCDF41PkJtKFr",
-        "price_usd": 4.052508587566056e-06,
-        "liquidity_usd": 4321.3281,
-        "volume_24h_usd": 3379.3974486492,
-        "tx_24h": 61.0,
-        "buys_24h": 40.0,
-        "sells_24h": 21.0,
-        "fdv_usd": 4666.880289,
-        "age_hours": 0.06536467638888889,
-        "created_at": "2026-12-06T15:50:01Z"
-      },
-      "mint": {
-        "address": "ENray4fo2eeDE6ZEqtRSNCXRA2g4M92cCDF41PkJtKFr",
+        "address": "5p9iNLQp5FqpETZY3TvdNWSM4jjGAJve3EQcqBRDniJc",
         "found": true,
         "is_token_mint": true,
         "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
@@ -1045,93 +73,25 @@
       "verdict": "DROP",
       "score": 0.0,
       "reasons": [
-        "liquidity $98 < floor $10,000"
+        "liquidity $1,518 < floor $10,000"
       ],
       "metrics": {
-        "pool": "jh / USDC",
-        "address": "FZ7joBcUpmoxnpe4z8ea3jHN1xiVqqxM1QGbKBEGWt9h",
+        "pool": "MP / SOL",
+        "address": "BcCXgUCs1pBpDWVQhHCVEoDyJCk12GTwe7BhCwsze3i5",
         "dex": "pump-fun",
-        "base_token": "CgbrvPgmDc8y9HqFSdsksmqrzzTkXQJAFKmUktj4pump",
-        "price_usd": 1.1048291174416595e-07,
-        "liquidity_usd": 98.032,
-        "volume_24h_usd": 597.9519865521,
-        "tx_24h": 162.0,
-        "buys_24h": 81.0,
-        "sells_24h": 81.0,
-        "fdv_usd": 122.50560184,
-        "age_hours": 0.06569921055555555,
-        "created_at": "2026-12-06T15:50:01Z"
+        "base_token": "J5gHrK4yzm6fTSuyd9HAsvpzzV5vvC54Qb4dEbvBpump",
+        "price_usd": 1.9188261517094352e-06,
+        "liquidity_usd": 1518.0886,
+        "volume_24h_usd": 226.5354978643,
+        "tx_24h": 2.0,
+        "buys_24h": 2.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 1918.826152,
+        "age_hours": 0.03970296083333333,
+        "created_at": "2026-12-08T13:03:12Z"
       },
       "mint": {
-        "address": "CgbrvPgmDc8y9HqFSdsksmqrzzTkXQJAFKmUktj4pump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,281 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "1fy / SOL",
-        "address": "5DzGbudQqfRnS15xzPr9JApoMBoGHsACcgrSdKXFWAK1",
-        "dex": "pump-fun",
-        "base_token": "ABmrbgAYB4qwwbD1vmJYgshgRdZF4nZvcLNrrhFFpump",
-        "price_usd": 1.6160776101187148e-06,
-        "liquidity_usd": 1281.0593,
-        "volume_24h_usd": 29.6764504216,
-        "tx_24h": 13.0,
-        "buys_24h": 6.0,
-        "sells_24h": 7.0,
-        "fdv_usd": 3233.35327,
-        "age_hours": 0.06601627666666667,
-        "created_at": "2026-12-06T15:50:01Z"
-      },
-      "mint": {
-        "address": "ABmrbgAYB4qwwbD1vmJYgshgRdZF4nZvcLNrrhFFpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $1,737 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "Dickcoin / USDT",
-        "address": "4zCXeY2JtYBnw4n1WhgoG1eM7mobjaCW7h4qeR6Bm89Y",
-        "dex": "stonkfun",
-        "base_token": "2ZiUXBjpCw4nfXZLRXKrwgawajepaD3RKGKTtVnA9Ktx",
-        "price_usd": 1.7282119566441472e-06,
-        "liquidity_usd": 1736.6173,
-        "volume_24h_usd": 3201.5052443327,
-        "tx_24h": 63.0,
-        "buys_24h": 28.0,
-        "sells_24h": 35.0,
-        "fdv_usd": 1728.211957,
-        "age_hours": 0.06828864277777778,
-        "created_at": "2026-12-06T15:49:54Z"
-      },
-      "mint": {
-        "address": "2ZiUXBjpCw4nfXZLRXKrwgawajepaD3RKGKTtVnA9Ktx",
+        "address": "J5gHrK4yzm6fTSuyd9HAsvpzzV5vvC54Qb4dEbvBpump",
         "found": true,
         "is_token_mint": true,
         "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
@@ -1147,163 +107,1270 @@
       "verdict": "DROP",
       "score": 0.0,
       "reasons": [
-        "liquidity $1,369 < floor $10,000"
+        "liquidity $1,420 < floor $10,000"
       ],
       "metrics": {
-        "pool": "Jesus / SOL",
-        "address": "Ciy88xbqbjHjPisFLt9woqwLs4wDHrwpdhCH8RdVL1Js",
+        "pool": "NBM / SOL",
+        "address": "CkGG6Gd2aRBB5yDrSQ8sNEounGuPrX2cdj5UsbGNGTQp",
         "dex": "pump-fun",
-        "base_token": "5Z2HNidLCWWu58ntDLWGd6vqamc7MgdKoZoYhhJfpump",
-        "price_usd": 1.7267805284764527e-06,
-        "liquidity_usd": 1368.9805,
-        "volume_24h_usd": 2773.7695409519,
-        "tx_24h": 45.0,
-        "buys_24h": 20.0,
-        "sells_24h": 25.0,
-        "fdv_usd": 1726.780528,
-        "age_hours": 0.06949754111111112,
-        "created_at": "2026-12-06T15:49:51Z"
-      },
-      "mint": {
-        "address": "5Z2HNidLCWWu58ntDLWGd6vqamc7MgdKoZoYhhJfpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 1000000000000000,
-        "supply": 1000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $246 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "LMAO / SOL",
-        "address": "2va1hnbjDtymTo9Vs5Qg43BRgPMVVtwQHrAPqb8gN5YF",
-        "dex": "pump-fun",
-        "base_token": "CNyKXg7acwE4nehaf1zKtPxseFJX9fv7Co6rHGz2pump",
-        "price_usd": 1.625901571900575e-07,
-        "liquidity_usd": 246.1797,
-        "volume_24h_usd": 330.2156553417,
-        "tx_24h": 58.0,
-        "buys_24h": 32.0,
-        "sells_24h": 26.0,
-        "fdv_usd": 317.782922,
-        "age_hours": 0.07133841722222223,
-        "created_at": "2026-12-06T15:49:46Z"
-      },
-      "mint": {
-        "address": "CNyKXg7acwE4nehaf1zKtPxseFJX9fv7Co6rHGz2pump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $3,317 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "PCA / SOL",
-        "address": "E788dzy4rUs9WZSDUD1dVehSyDgPCMXc3vjrazejwTZG",
-        "dex": "pump-fun",
-        "base_token": "9d3FCrdQWN3UTQHiwZzHJdzb2km554oEnyUoitmrpump",
-        "price_usd": 4.235614564028728e-06,
-        "liquidity_usd": 3316.522,
-        "volume_24h_usd": 140.6691912988,
-        "tx_24h": 36.0,
-        "buys_24h": 21.0,
-        "sells_24h": 15.0,
-        "fdv_usd": 8471.229128,
-        "age_hours": 0.07261983888888889,
-        "created_at": "2026-12-06T15:49:43Z"
-      },
-      "mint": {
-        "address": "9d3FCrdQWN3UTQHiwZzHJdzb2km554oEnyUoitmrpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $5 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "67mas / SOL",
-        "address": "Pt9WYGyUudheokPJLao8SerM4aSWgGvvvewk7PFMXrU",
-        "dex": "pump-fun",
-        "base_token": "86KpcUsRTq7cGvi1Ud1u74fAz5m5Ukvh29TYZ5uMpump",
-        "price_usd": 5.6827651424952715e-09,
-        "liquidity_usd": 4.7276,
-        "volume_24h_usd": 363.8732189774,
-        "tx_24h": 260.0,
-        "buys_24h": 139.0,
-        "sells_24h": 121.0,
-        "fdv_usd": 8.684019352,
-        "age_hours": 0.07408252916666667,
-        "created_at": "2026-12-06T15:49:39Z"
-      },
-      "mint": {
-        "address": "86KpcUsRTq7cGvi1Ud1u74fAz5m5Ukvh29TYZ5uMpump",
-        "found": true,
-        "is_token_mint": true,
-        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 2000000000000000,
-        "supply": 2000000000.0,
-        "decimals": 6,
-        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
-      }
-    },
-    {
-      "verdict": "DROP",
-      "score": 0.0,
-      "reasons": [
-        "liquidity $2,359 < floor $10,000"
-      ],
-      "metrics": {
-        "pool": "1fy / SOL",
-        "address": "BSyXwBdU8EGkjj81xWQm1Kfj25rrNZnJxBHbNVpvnKnW",
-        "dex": "pump-fun",
-        "base_token": "GWPuKorEoje4v4hhE2kddpLu3AWvMDNe9YJC26b9pump",
-        "price_usd": 2.9794920273351565e-06,
-        "liquidity_usd": 2359.2919,
-        "volume_24h_usd": 12.5863673246,
-        "tx_24h": 5.0,
-        "buys_24h": 4.0,
+        "base_token": "B1mLnL4fr65u2VcZJ4dkdoVwdnqPoZg6riZFvAYwV3QD",
+        "price_usd": 1.7928577002098809e-06,
+        "liquidity_usd": 1419.8248,
+        "volume_24h_usd": 67.5673382904,
+        "tx_24h": 3.0,
+        "buys_24h": 2.0,
         "sells_24h": 1.0,
-        "fdv_usd": 4879.019944,
-        "age_hours": 0.07441431555555555,
-        "created_at": "2026-12-06T15:49:39Z"
+        "fdv_usd": 1792.8577,
+        "age_hours": 0.0407018125,
+        "created_at": "2026-12-08T13:03:09Z"
       },
       "mint": {
-        "address": "GWPuKorEoje4v4hhE2kddpLu3AWvMDNe9YJC26b9pump",
-        "found": false,
-        "error": "Remote end closed connection without response"
+        "address": "B1mLnL4fr65u2VcZJ4dkdoVwdnqPoZg6riZFvAYwV3QD",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,330 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "4jTZsYGyXdwVcudSox4VqTdFccqf54sENg2VwaN63bui",
+        "dex": "pump-fun",
+        "base_token": "5SjmzbKmSENcf9SA5FPLUmq3WSeMBqhEYGnoRkqBpump",
+        "price_usd": 1.6784086523250984e-06,
+        "liquidity_usd": 1329.7945,
+        "volume_24h_usd": 0.05928792715,
+        "tx_24h": 1.0,
+        "buys_24h": 1.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 1678.408652,
+        "age_hours": 0.04142385777777778,
+        "created_at": "2026-12-08T13:03:07Z"
+      },
+      "mint": {
+        "address": "5SjmzbKmSENcf9SA5FPLUmq3WSeMBqhEYGnoRkqBpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,330 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "Fa85FpcWsjcBVPes9qRXyMQtkF4ivr9drstyQTdaLqAD",
+        "dex": "pump-fun",
+        "base_token": "4dDGJPnJ2RzFEhCfJTYm1LhmtgsHxzuFmcHoiPZzpump",
+        "price_usd": 1.6784086523250984e-06,
+        "liquidity_usd": 1329.7945,
+        "volume_24h_usd": 0.05928792715,
+        "tx_24h": 1.0,
+        "buys_24h": 1.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 1678.408652,
+        "age_hours": 0.0417152825,
+        "created_at": "2026-12-08T13:03:07Z"
+      },
+      "mint": {
+        "address": "4dDGJPnJ2RzFEhCfJTYm1LhmtgsHxzuFmcHoiPZzpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "only 24 tx in 24h (< 25)"
+      ],
+      "metrics": {
+        "pool": "FIGHT / SOL",
+        "address": "HbDrUCwQCaeV5YyzAU161tkuqng8LifBJbFnQ6VjPnb6",
+        "dex": "meteora-dbc",
+        "base_token": "BVcgGB6SLAdGCMjH7Bj26d6hYuJtabdNpmTSEDYZKNtf",
+        "price_usd": 5.3432753986031195e-05,
+        "liquidity_usd": 53466.969,
+        "volume_24h_usd": 839.281830292,
+        "tx_24h": 24.0,
+        "buys_24h": 14.0,
+        "sells_24h": 10.0,
+        "fdv_usd": 60321.97407,
+        "age_hours": 0.04196102833333333,
+        "created_at": "2026-12-08T13:03:07Z"
+      },
+      "mint": {
+        "address": "BVcgGB6SLAdGCMjH7Bj26d6hYuJtabdNpmTSEDYZKNtf",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "WATCH",
+      "score": 47.8,
+      "reasons": [
+        "liquidity $78,364 (+9)",
+        "82 tx/24h (+1)",
+        "buy share 83% (+15)",
+        "pool age 0.0h (+2)",
+        "authorities renounced score (+20)"
+      ],
+      "metrics": {
+        "pool": "ROOJNG / SOL",
+        "address": "5kEhKdYW39PxzGsYtxLhm2tX4zJbuJxQmnSaCCRmsJbE",
+        "dex": "pumpswap",
+        "base_token": "9y4mMELUZCmYncZPU4T1cz82UtqgXT5zrXpDsAxBbonk",
+        "price_usd": 4.508006321983122e-05,
+        "liquidity_usd": 78364.2486,
+        "volume_24h_usd": 11096.0112927754,
+        "tx_24h": 82.0,
+        "buys_24h": 68.0,
+        "sells_24h": 14.0,
+        "fdv_usd": 44845.17976,
+        "age_hours": 0.04218926277777778,
+        "created_at": "2026-12-08T13:03:07Z"
+      },
+      "mint": {
+        "address": "9y4mMELUZCmYncZPU4T1cz82UtqgXT5zrXpDsAxBbonk",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 999992904175410791,
+        "supply": 999992904.1754107,
+        "decimals": 9,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $2,450 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "cupsey / PUMP",
+        "address": "6V6QtyvgcAz6MJbuMQgttZ9bPApSxMVzGVhsbS2uxQDc",
+        "dex": "pump-fun",
+        "base_token": "68NgokUXCkC6iKougfQeBf73zWGyuE8Lfjk9p9KRgwbi",
+        "price_usd": 3.0879063075485235e-06,
+        "liquidity_usd": 2449.5025,
+        "volume_24h_usd": 479.6823525499,
+        "tx_24h": 11.0,
+        "buys_24h": 4.0,
+        "sells_24h": 7.0,
+        "fdv_usd": 3087.906308,
+        "age_hours": 0.04263755,
+        "created_at": "2026-12-08T13:03:06Z"
+      },
+      "mint": {
+        "address": "68NgokUXCkC6iKougfQeBf73zWGyuE8Lfjk9p9KRgwbi",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $110 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "Ye / SOL",
+        "address": "7tzGd4BkMBxSAD56w1nJH6goMe9G6yYFSc6qKBRgzt1o",
+        "dex": "pump-fun",
+        "base_token": "DjYwQyHWBVNaaveseKQ9R81b6ehvy385TUdQFbXbpump",
+        "price_usd": 1.4537518828347014e-08,
+        "liquidity_usd": 110.4614,
+        "volume_24h_usd": 451.3720064249,
+        "tx_24h": 101.0,
+        "buys_24h": 58.0,
+        "sells_24h": 43.0,
+        "fdv_usd": 415.0991516,
+        "age_hours": 0.04475016833333333,
+        "created_at": "2026-12-08T13:02:59Z"
+      },
+      "mint": {
+        "address": "DjYwQyHWBVNaaveseKQ9R81b6ehvy385TUdQFbXbpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $2,833 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "Dty6YiYNtnpQFYzqkpL1VQkv2DdBW4aTBHwN4HokZaGP",
+        "dex": "pump-fun",
+        "base_token": "Afa2emGH1B52WpTeg16JrZu4RoeeHHEabuHro5C6FeU2",
+        "price_usd": 2.4552210898861375e-06,
+        "liquidity_usd": 2832.6872,
+        "volume_24h_usd": 7656.7221156947,
+        "tx_24h": 261.0,
+        "buys_24h": 149.0,
+        "sells_24h": 112.0,
+        "fdv_usd": 3023.037272,
+        "age_hours": 0.04661357527777778,
+        "created_at": "2026-12-08T13:02:53Z"
+      },
+      "mint": {
+        "address": "Afa2emGH1B52WpTeg16JrZu4RoeeHHEabuHro5C6FeU2",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,436 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "C2By3tSqmgqnJzZ5bvtbR1Mj2BPksPD8712oT5BHoyFe",
+        "dex": "pump-fun",
+        "base_token": "DM9zr6q8NnaDFB1AU6cucUudN9zTeQM24PEdtodpDrHn",
+        "price_usd": 1.7366760197285821e-06,
+        "liquidity_usd": 1436.0842,
+        "volume_24h_usd": 1678.6788873574,
+        "tx_24h": 22.0,
+        "buys_24h": 11.0,
+        "sells_24h": 11.0,
+        "fdv_usd": 1824.032234,
+        "age_hours": 0.04761071361111111,
+        "created_at": "2026-12-08T13:02:50Z"
+      },
+      "mint": {
+        "address": "DM9zr6q8NnaDFB1AU6cucUudN9zTeQM24PEdtodpDrHn",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $2,273 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "EK3AJceN4TUx6FKX7c7dbwdyuNf7n2WZYGvwwXhmZyGQ",
+        "dex": "pump-fun",
+        "base_token": "DnKSHGdf4kF9fFxyaB5mDcrjx52mga1bG3VCP2mapump",
+        "price_usd": 3.345253674991811e-06,
+        "liquidity_usd": 2272.8454,
+        "volume_24h_usd": 1103.5996349192,
+        "tx_24h": 29.0,
+        "buys_24h": 19.0,
+        "sells_24h": 10.0,
+        "fdv_usd": 3346.03335,
+        "age_hours": 0.04922429777777778,
+        "created_at": "2026-12-08T13:02:45Z"
+      },
+      "mint": {
+        "address": "DnKSHGdf4kF9fFxyaB5mDcrjx52mga1bG3VCP2mapump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,330 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "BsUeE1PPBuyaPphagNiH2Ce636zrXwuvjSeu8E6NuvQE",
+        "dex": "pump-fun",
+        "base_token": "7S7Q8RhwW65ELD7KWRF1BubgbEeT931ZTiRD16ctpump",
+        "price_usd": 1.6780094969518052e-06,
+        "liquidity_usd": 1329.7964,
+        "volume_24h_usd": 0.05927382743,
+        "tx_24h": 1.0,
+        "buys_24h": 1.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 1678.009497,
+        "age_hours": 0.04939466111111111,
+        "created_at": "2026-12-08T13:02:45Z"
+      },
+      "mint": {
+        "address": "7S7Q8RhwW65ELD7KWRF1BubgbEeT931ZTiRD16ctpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,330 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "4qdLLDfaA2HpE1uyShBEizZ4GUvZBhsDL3uTMvEFVeyS",
+        "dex": "pump-fun",
+        "base_token": "AfY4vL2dF6px3DeXpUtfcBAmPfydPTSRtP7R84d1pump",
+        "price_usd": 1.6780094969518052e-06,
+        "liquidity_usd": 1329.7964,
+        "volume_24h_usd": 0.05927382743,
+        "tx_24h": 1.0,
+        "buys_24h": 1.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 1678.009497,
+        "age_hours": 0.04955820222222222,
+        "created_at": "2026-12-08T13:02:45Z"
+      },
+      "mint": {
+        "address": "AfY4vL2dF6px3DeXpUtfcBAmPfydPTSRtP7R84d1pump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $2,186 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "JENSEN / SOL",
+        "address": "FECuuCUCdEPDKQ536h6KmrJU2qNpdMLeMmabkKf1T42P",
+        "dex": "pump-fun",
+        "base_token": "CcVWz96Npwte6TyQJhME3PBnsvZw1bQ67pRXoJhnpump",
+        "price_usd": 2.650131106826915e-06,
+        "liquidity_usd": 2185.8167,
+        "volume_24h_usd": 725.5707725491,
+        "tx_24h": 22.0,
+        "buys_24h": 16.0,
+        "sells_24h": 6.0,
+        "fdv_usd": 2813.009102,
+        "age_hours": 0.05113905916666667,
+        "created_at": "2026-12-08T13:02:40Z"
+      },
+      "mint": {
+        "address": "CcVWz96Npwte6TyQJhME3PBnsvZw1bQ67pRXoJhnpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $0 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SPACEDOG / SOL",
+        "address": "39DnUAN8ZtPdV1daR1Z2wTi8TsArkmMXQfToMf4epv1P",
+        "dex": "meteora-damm-v2",
+        "base_token": "4U8GdeNFRvCfeaLCwfwNM8eqyLTbsCqSTYzyPTGmAuX4",
+        "price_usd": 3.8057878359271674e-05,
+        "liquidity_usd": 0.1739,
+        "volume_24h_usd": 0.09277823973,
+        "tx_24h": 4.0,
+        "buys_24h": 4.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 33798.68967,
+        "age_hours": 0.05212482611111111,
+        "created_at": "2026-12-08T13:02:37Z"
+      },
+      "mint": {
+        "address": "4U8GdeNFRvCfeaLCwfwNM8eqyLTbsCqSTYzyPTGmAuX4",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "WATCH",
+      "score": 35.8,
+      "reasons": [
+        "liquidity $12,740 (+2)",
+        "257 tx/24h (+4)",
+        "buy share 51% (+8)",
+        "pool age 0.1h (+2)",
+        "authorities renounced score (+20)"
+      ],
+      "metrics": {
+        "pool": "SPACEDOG / SOL",
+        "address": "3NAQVJ4gNcZ4ura7TaKt3x2YPeJkncvZHq33jbxNNZhE",
+        "dex": "pumpswap",
+        "base_token": "4U8GdeNFRvCfeaLCwfwNM8eqyLTbsCqSTYzyPTGmAuX4",
+        "price_usd": 4.461372266538799e-05,
+        "liquidity_usd": 12740.2754,
+        "volume_24h_usd": 14628.2730823175,
+        "tx_24h": 257.0,
+        "buys_24h": 131.0,
+        "sells_24h": 126.0,
+        "fdv_usd": 35734.70796,
+        "age_hours": 0.052124854444444445,
+        "created_at": "2026-12-08T13:02:37Z"
+      },
+      "mint": {
+        "address": "4U8GdeNFRvCfeaLCwfwNM8eqyLTbsCqSTYzyPTGmAuX4",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $0 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SPACEDOG / SOL",
+        "address": "AyEaGkgry2LEoQnaRArXuTj6uZJzZiLQwYYNPBYttjU",
+        "dex": "meteora-dbc",
+        "base_token": "4U8GdeNFRvCfeaLCwfwNM8eqyLTbsCqSTYzyPTGmAuX4",
+        "price_usd": 2.7079763224126297e-11,
+        "liquidity_usd": 0.0,
+        "volume_24h_usd": 0.005388932485,
+        "tx_24h": 1.0,
+        "buys_24h": 1.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 0.02707976322,
+        "age_hours": 0.05212487222222222,
+        "created_at": "2026-12-08T13:02:37Z"
+      },
+      "mint": {
+        "address": "4U8GdeNFRvCfeaLCwfwNM8eqyLTbsCqSTYzyPTGmAuX4",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $8,612 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SPACEDOG / SOL",
+        "address": "C73GpL9TqgdGJwqz7NdeucH9HFu6JqgDd9yXgmpPhBEC",
+        "dex": "pumpswap",
+        "base_token": "GMpxiFduzuGQxauVRWxHU4PLpFA8yVrmzSgjhhwrwxdr",
+        "price_usd": 2.2660410597646523e-05,
+        "liquidity_usd": 8612.4085,
+        "volume_24h_usd": 3161.6517861814,
+        "tx_24h": 209.0,
+        "buys_24h": 169.0,
+        "sells_24h": 40.0,
+        "fdv_usd": 21216.88572,
+        "age_hours": 0.052855971111111115,
+        "created_at": "2026-12-08T13:02:35Z"
+      },
+      "mint": {
+        "address": "GMpxiFduzuGQxauVRWxHU4PLpFA8yVrmzSgjhhwrwxdr",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,395 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SAYLORAI / SOL",
+        "address": "C2KsL9TgWYuYzy4m7ToL6AKS346r71KZ6MRQyEhtW6N4",
+        "dex": "pump-fun",
+        "base_token": "48qc4rPa7yMbFMgYktrCw8j6yNGtit7exQ79HEqjpump",
+        "price_usd": 1.759214767878846e-06,
+        "liquidity_usd": 1395.1978,
+        "volume_24h_usd": 49.7629654232,
+        "tx_24h": 3.0,
+        "buys_24h": 2.0,
+        "sells_24h": 1.0,
+        "fdv_usd": 1760.619452,
+        "age_hours": 0.0674748286111111,
+        "created_at": "2026-12-08T13:01:43Z"
+      },
+      "mint": {
+        "address": "48qc4rPa7yMbFMgYktrCw8j6yNGtit7exQ79HEqjpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,769 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "SI / SOL",
+        "address": "EG8LgTxERYtTVoZG8fkYo7j4mSvu58VAP3BZTN36pnoV",
+        "dex": "pump-fun",
+        "base_token": "B5nJxp1X9UhzpVsPy88bf6V1g4urEBRiakhbjahaPam9",
+        "price_usd": 1.6786300762577027e-06,
+        "liquidity_usd": 1768.9085,
+        "volume_24h_usd": 1587.1264577516,
+        "tx_24h": 32.0,
+        "buys_24h": 19.0,
+        "sells_24h": 13.0,
+        "fdv_usd": 1704.757611,
+        "age_hours": 0.06857082083333332,
+        "created_at": "2026-12-08T13:01:40Z"
+      },
+      "mint": {
+        "address": "B5nJxp1X9UhzpVsPy88bf6V1g4urEBRiakhbjahaPam9",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,417 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "\u5e73\u5b89\u5e78\u798f / SOL",
+        "address": "8oci2SC9v8jRnKQP664vWBJS7cBfMzySR85U93BuKDAW",
+        "dex": "pump-fun",
+        "base_token": "6daam4sB9nhkhXkQ4mX3Xj4dimarozFsWRV71rWH7WMH",
+        "price_usd": 1.701779792251611e-06,
+        "liquidity_usd": 1416.8075,
+        "volume_24h_usd": 3060.7797982026,
+        "tx_24h": 57.0,
+        "buys_24h": 26.0,
+        "sells_24h": 31.0,
+        "fdv_usd": 1701.779792,
+        "age_hours": 0.06907613972222222,
+        "created_at": "2026-12-08T13:01:39Z"
+      },
+      "mint": {
+        "address": "6daam4sB9nhkhXkQ4mX3Xj4dimarozFsWRV71rWH7WMH",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,318 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "POPCAT / SOL",
+        "address": "EkpgpUGZRsYbR1LCyA1CJe3wJ6yQ26HewLKoYMkR8ZZ6",
+        "dex": "meteora-damm-v2",
+        "base_token": "F4porEW8rUKPcuf3Ae7YKb46GkjVZPqr6G3P6wv2mKpV",
+        "price_usd": 3.6129068498825216e-05,
+        "liquidity_usd": 1318.2528,
+        "volume_24h_usd": 194.7739406564,
+        "tx_24h": 29.0,
+        "buys_24h": 16.0,
+        "sells_24h": 13.0,
+        "fdv_usd": 35091.76268,
+        "age_hours": 0.06931352444444444,
+        "created_at": "2026-12-08T13:01:39Z"
+      },
+      "mint": {
+        "address": "F4porEW8rUKPcuf3Ae7YKb46GkjVZPqr6G3P6wv2mKpV",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,128 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "att / SOL",
+        "address": "B4eq4q5zeGGsweHc13CGWwcbDJxksiCKQf2vz5ZgtdEE",
+        "dex": "pump-fun",
+        "base_token": "63Xo6tB7P7qjZiqvq6UFa99bCp4xfvTLZ9hPkZV4pump",
+        "price_usd": 1.8239367008425328e-06,
+        "liquidity_usd": 1127.9932,
+        "volume_24h_usd": 294.3391516376,
+        "tx_24h": 44.0,
+        "buys_24h": 26.0,
+        "sells_24h": 18.0,
+        "fdv_usd": 3647.873402,
+        "age_hours": 0.07032447972222222,
+        "created_at": "2026-12-08T13:01:36Z"
+      },
+      "mint": {
+        "address": "63Xo6tB7P7qjZiqvq6UFa99bCp4xfvTLZ9hPkZV4pump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,868 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "LIANG / SOL",
+        "address": "9jVNQy6zTN286SEHvrxXjdCCTEdJuYeoB95eGDLSkpyg",
+        "dex": "meteora-damm-v2",
+        "base_token": "CiH2qu2a99xPjyP9ZbihfBe2b9hUA5Q7w2hFQ1USby5n",
+        "price_usd": 0.00011281416497510292,
+        "liquidity_usd": 1868.0665,
+        "volume_24h_usd": 4447.9140856766,
+        "tx_24h": 334.0,
+        "buys_24h": 169.0,
+        "sells_24h": 165.0,
+        "fdv_usd": 86521.06312,
+        "age_hours": 0.07195037416666666,
+        "created_at": "2026-12-08T13:01:31Z"
+      },
+      "mint": {
+        "address": "CiH2qu2a99xPjyP9ZbihfBe2b9hUA5Q7w2hFQ1USby5n",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,491 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "LaMisery / SOL",
+        "address": "3iWkxYVZSAbAFHfryXaiPohX3f6M4tUuwJMoLz4wbxWG",
+        "dex": "pump-fun",
+        "base_token": "HAjMKZtTXP7nK3qtf2WjL16Ji21Q8VWiwpHM6SJipump",
+        "price_usd": 8.789549748570352e-09,
+        "liquidity_usd": 1490.5176,
+        "volume_24h_usd": 332.2193338316,
+        "tx_24h": 111.0,
+        "buys_24h": 58.0,
+        "sells_24h": 53.0,
+        "fdv_usd": 21.10773888,
+        "age_hours": 0.07296406,
+        "created_at": "2026-12-08T13:01:28Z"
+      },
+      "mint": {
+        "address": "HAjMKZtTXP7nK3qtf2WjL16Ji21Q8VWiwpHM6SJipump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $301 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "UNGOAT / SOL",
+        "address": "7euzanYTbUvSng3kHDpm8dUedJPpbMdG9nouCGqhz82h",
+        "dex": "pumpswap",
+        "base_token": "86d2Mgupk58wrCJtXD4WmgxPyvqb4MabjxuHVSEQpump",
+        "price_usd": 7.855393697540407e-07,
+        "liquidity_usd": 300.9098,
+        "volume_24h_usd": 54.340333791,
+        "tx_24h": 39.0,
+        "buys_24h": 33.0,
+        "sells_24h": 6.0,
+        "fdv_usd": 1529.9897518,
+        "age_hours": 0.07406774055555555,
+        "created_at": "2026-12-08T13:01:25Z"
+      },
+      "mint": {
+        "address": "86d2Mgupk58wrCJtXD4WmgxPyvqb4MabjxuHVSEQpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $2,442 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "URANUS / SOL",
+        "address": "5kYqxtA6oYy91EmjfJaTtggw4ep8qujSHVdJ1UmmgSKb",
+        "dex": "meteora-damm-v2",
+        "base_token": "B4tKzhu8nqntZvmkr77wM5BBWQ4eunoeDLkXGsE4x2Y3",
+        "price_usd": 9.804757412735857e-06,
+        "liquidity_usd": 2442.1596,
+        "volume_24h_usd": 983.2687230119,
+        "tx_24h": 90.0,
+        "buys_24h": 36.0,
+        "sells_24h": 54.0,
+        "fdv_usd": 26966.71296,
+        "age_hours": 0.07543991750000001,
+        "created_at": "2026-12-08T13:01:21Z"
+      },
+      "mint": {
+        "address": "B4tKzhu8nqntZvmkr77wM5BBWQ4eunoeDLkXGsE4x2Y3",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $0 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "LIANG / SOL",
+        "address": "5LFyGeXqsx77135WiJyrVWxAX1yvZhVDtHNQtGNuFENn",
+        "dex": "meteora-dbc",
+        "base_token": "CiH2qu2a99xPjyP9ZbihfBe2b9hUA5Q7w2hFQ1USby5n",
+        "price_usd": 2.898068165304712e-05,
+        "liquidity_usd": 0.0,
+        "volume_24h_usd": 32.8519590734,
+        "tx_24h": 7.0,
+        "buys_24h": 7.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 28980.68165,
+        "age_hours": 0.07571771777777778,
+        "created_at": "2026-12-08T13:01:20Z"
+      },
+      "mint": {
+        "address": "CiH2qu2a99xPjyP9ZbihfBe2b9hUA5Q7w2hFQ1USby5n",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,005 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "Lone / SOL",
+        "address": "HNWmQX2qBhk46QQhwdjkSLMWbRSAwrN9m5B5MXDJLcC4",
+        "dex": "pump-fun",
+        "base_token": "AYH6EndYf7z2CnztJxFwB8GaptjP2ZbYHwF7XFnVpump",
+        "price_usd": 8.03898545419602e-07,
+        "liquidity_usd": 1005.4137,
+        "volume_24h_usd": 107.9013983611,
+        "tx_24h": 28.0,
+        "buys_24h": 18.0,
+        "sells_24h": 10.0,
+        "fdv_usd": 1607.7970908,
+        "age_hours": 0.07653374444444444,
+        "created_at": "2026-12-08T13:01:18Z"
+      },
+      "mint": {
+        "address": "AYH6EndYf7z2CnztJxFwB8GaptjP2ZbYHwF7XFnVpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,300 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "Solvex / SOL",
+        "address": "C2dSjDWs3Y46AJj24QUkQWtxU5yVCnERaS4JzC67N9fX",
+        "dex": "meteora-damm-v2",
+        "base_token": "C7ikVGkApvNshWYurB5i6Y21i1d8k46D6UwpDs9AeoiR",
+        "price_usd": 5.074780719220986e-05,
+        "liquidity_usd": 1300.4598,
+        "volume_24h_usd": 233.7578837837,
+        "tx_24h": 32.0,
+        "buys_24h": 17.0,
+        "sells_24h": 15.0,
+        "fdv_usd": 50538.5735,
+        "age_hours": 0.07672981333333333,
+        "created_at": "2026-12-08T13:01:18Z"
+      },
+      "mint": {
+        "address": "C7ikVGkApvNshWYurB5i6Y21i1d8k46D6UwpDs9AeoiR",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $421 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "Lone / SOL",
+        "address": "J7GsmZxFE7MwFSkDHSq8gkpMe1oDkS6SyddmuWguKBx6",
+        "dex": "pump-fun",
+        "base_token": "5a3JoGh6aWggaXBRutLs3jQEkuoPrtZ7gvEKEbYLpump",
+        "price_usd": 1.5914953507145348e-07,
+        "liquidity_usd": 421.485,
+        "volume_24h_usd": 103.3995668252,
+        "tx_24h": 38.0,
+        "buys_24h": 19.0,
+        "sells_24h": 19.0,
+        "fdv_usd": 345.2226862,
+        "age_hours": 0.07911837611111111,
+        "created_at": "2026-12-08T13:01:10Z"
+      },
+      "mint": {
+        "address": "5a3JoGh6aWggaXBRutLs3jQEkuoPrtZ7gvEKEbYLpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $343 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "beer / SOL",
+        "address": "t7ffefVYavZPgErnspJo1WwUSLewE4B5cknirSodmxh",
+        "dex": "pump-fun",
+        "base_token": "2Z5ZaPusJvX7qjHN2uGYyrccsHTFjdYYgp7BJB2xpump",
+        "price_usd": 7.390302544311738e-08,
+        "liquidity_usd": 343.0581,
+        "volume_24h_usd": 390.5261532451,
+        "tx_24h": 110.0,
+        "buys_24h": 57.0,
+        "sells_24h": 53.0,
+        "fdv_usd": 146.5966654,
+        "age_hours": 0.0793464738888889,
+        "created_at": "2026-12-08T13:01:10Z"
+      },
+      "mint": {
+        "address": "2Z5ZaPusJvX7qjHN2uGYyrccsHTFjdYYgp7BJB2xpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,339 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "Quantum / SOL",
+        "address": "97JM2Vi8aiqpGoP8StiF3vhMUZi73BRTsCRvXKuPfZE2",
+        "dex": "pump-fun",
+        "base_token": "DbgerWXHZxyKaScTKY5fenwKaXVxchnApkA1Wih8pump",
+        "price_usd": 1.6873576323087405e-06,
+        "liquidity_usd": 1339.1907,
+        "volume_24h_usd": 7.855067272,
+        "tx_24h": 2.0,
+        "buys_24h": 2.0,
+        "sells_24h": 0.0,
+        "fdv_usd": 1687.357632,
+        "age_hours": 0.08034503666666667,
+        "created_at": "2026-12-08T13:01:07Z"
+      },
+      "mint": {
+        "address": "DbgerWXHZxyKaScTKY5fenwKaXVxchnApkA1Wih8pump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $2,256 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "ch / SOL",
+        "address": "3vETDihsiDaCgQxwQgixSH4H3u9Gagf6nBHByePX8N9Q",
+        "dex": "pump-fun",
+        "base_token": "JDRK9GE8H7Z24E3oaHWCp7BKWjtdEKA1snFzzARNpump",
+        "price_usd": 1.8353722786290338e-06,
+        "liquidity_usd": 2256.0992,
+        "volume_24h_usd": 356.5279701671,
+        "tx_24h": 23.0,
+        "buys_24h": 14.0,
+        "sells_24h": 9.0,
+        "fdv_usd": 3670.744558,
+        "age_hours": 0.0808144138888889,
+        "created_at": "2026-12-08T13:01:06Z"
+      },
+      "mint": {
+        "address": "JDRK9GE8H7Z24E3oaHWCp7BKWjtdEKA1snFzzARNpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 2000000000000000,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,365 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "Sheep / SOL",
+        "address": "FHL93dZKb6D4k4tV9xDfbJa5rXfTqWWDiai58cPrKVbB",
+        "dex": "pump-fun",
+        "base_token": "7Y1r36jC8BxYGKoZYkwQ2x9JAJya3TjKxWB4S2uQpump",
+        "price_usd": 1.720065491831617e-06,
+        "liquidity_usd": 1365.0342,
+        "volume_24h_usd": 1106.6737168746,
+        "tx_24h": 54.0,
+        "buys_24h": 25.0,
+        "sells_24h": 29.0,
+        "fdv_usd": 1720.065492,
+        "age_hours": 0.08293214666666666,
+        "created_at": "2026-12-08T13:00:59Z"
+      },
+      "mint": {
+        "address": "7Y1r36jC8BxYGKoZYkwQ2x9JAJya3TjKxWB4S2uQpump",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "WATCH",
+      "score": 42.9,
+      "reasons": [
+        "liquidity $21,616 (+3)",
+        "200 tx/24h (+3)",
+        "buy share 83% (+15)",
+        "pool age 0.1h (+2)",
+        "authorities renounced score (+20)"
+      ],
+      "metrics": {
+        "pool": "CASH / SOL",
+        "address": "Eqit6Tq425sVrnnDAS39SFU2M9oVkYWLXdgJniLdmfeT",
+        "dex": "pumpswap",
+        "base_token": "6PYhbCJL9hzjBdR2cFWyYPiTnRqPgcgE4CYggBSWjpV3",
+        "price_usd": 1.1591748894197054e-05,
+        "liquidity_usd": 21615.8891,
+        "volume_24h_usd": 5308.1357141263,
+        "tx_24h": 200.0,
+        "buys_24h": 166.0,
+        "sells_24h": 34.0,
+        "fdv_usd": 11416.45133,
+        "age_hours": 0.08422073361111111,
+        "created_at": "2026-12-08T13:00:55Z"
+      },
+      "mint": {
+        "address": "6PYhbCJL9hzjBdR2cFWyYPiTnRqPgcgE4CYggBSWjpV3",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $1,731 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "FornaxA / SOL",
+        "address": "2vTkzmWfYX4esUkfnNXGer8SD5CYD9inoq1u2GqWGf81",
+        "dex": "pump-fun",
+        "base_token": "8ywa4sPSYCe6pWdHVxpbpQvCj1buVAXVcEqmUgtkAxSk",
+        "price_usd": 2.0241072872669387e-06,
+        "liquidity_usd": 1731.4215,
+        "volume_24h_usd": 2072.9121722095,
+        "tx_24h": 45.0,
+        "buys_24h": 21.0,
+        "sells_24h": 24.0,
+        "fdv_usd": 2236.224662,
+        "age_hours": 0.0847655211111111,
+        "created_at": "2026-12-08T13:00:54Z"
+      },
+      "mint": {
+        "address": "8ywa4sPSYCe6pWdHVxpbpQvCj1buVAXVcEqmUgtkAxSk",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
+      }
+    },
+    {
+      "verdict": "DROP",
+      "score": 0.0,
+      "reasons": [
+        "liquidity $562 < floor $10,000"
+      ],
+      "metrics": {
+        "pool": "RIDE / SOL",
+        "address": "J86ZvsgBgqPxmRTSeJYAE9q6AxxkdD5f3aqkoRNvySgz",
+        "dex": "raydium-launchlab",
+        "base_token": "C2QAUaJ4mv99xtckyhMQ6rBC81GZK6h7MXaCBsJvWaZy",
+        "price_usd": 5.593399527662463e-07,
+        "liquidity_usd": 561.590997014122,
+        "volume_24h_usd": 894.6623405857,
+        "tx_24h": 10.0,
+        "buys_24h": 5.0,
+        "sells_24h": 5.0,
+        "fdv_usd": 559.3399528,
+        "age_hours": 0.08494108055555556,
+        "created_at": "2026-12-08T13:00:54Z"
+      },
+      "mint": {
+        "address": "C2QAUaJ4mv99xtckyhMQ6rBC81GZK6h7MXaCBsJvWaZy",
+        "found": true,
+        "is_token_mint": true,
+        "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo (https://api.mainnet-beta.solana.com)"
       }
     }
   ]

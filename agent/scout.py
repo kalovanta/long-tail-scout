@@ -30,6 +30,24 @@ from briefing import write_briefing       # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+def _load_dotenv():
+    """Load KEY=VALUE pairs from the project .env (if present) into the
+    environment, without overriding variables already set. Stdlib only,
+    so `cp .env.example .env` is all a fresh checkout needs."""
+    path = os.path.join(ROOT, ".env")
+    if not os.path.exists(path):
+        return
+    with open(path) as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+_load_dotenv()
+
+
 def load_sample():
     path = os.path.join(ROOT, "data", "sample", "new_pools_solana.json")
     with open(path) as f:
