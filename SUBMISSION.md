@@ -15,10 +15,9 @@ account holder's Earn sign-in.
   (13:05 UTC). A judge can clone it and reproduce a run from the
   README in under a minute.
 - **GitHub repo:** https://github.com/kalovanta/long-tail-scout (public)
-- **Demo video:** `demo.mp4` (2 min 09 s, narrated) is produced and
-  sits in the project folder. The Earn form expects a hosted video
-  link, so the remaining step is uploading `demo.mp4` to YouTube
-  (unlisted is fine) or Loom and pasting that URL into the form.
+- **Demo video:** https://www.youtube.com/watch?v=2MAxJBqEASE
+  (Unlisted, 2 min 09 s, narrated — uploaded 2026-12-08 to the
+  holder's channel "Haise Vnz". Local file: `demo.mp4`.)
 
 ## What it does — and for whom (Usefulness)
 
@@ -100,11 +99,11 @@ no mock data). Shot list:
 Full narration text is reproduced in the project working notes; the
 video file itself is the deliverable.
 
-## Remaining steps (account holder only)
+## Remaining steps
 
-1. Upload `demo.mp4` to YouTube/Loom → get the video URL.
-2. Push the final package to GitHub (files changed since the last
-   push: `README.md`, `agent/scout.py`, `output/brief.md`,
-   `output/brief.json`; new: `SUBMISSION.md`, `demo.mp4`).
+1. ~~Upload `demo.mp4` to YouTube~~ — DONE 2026-12-08:
+   https://www.youtube.com/watch?v=2MAxJBqEASE (Unlisted).
+2. ~~Push the final package to GitHub~~ — DONE 2026-12-08
+   (commit 98881e4 on main; this SUBMISSION.md update follows).
 3. Submit on Superteam Earn before **15 Dec 2026, 23:59 UTC** using
    the answers above, from the holder's Earn account.
