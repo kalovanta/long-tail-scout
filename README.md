@@ -22,14 +22,18 @@ due-diligence memo of example #1).
   liquidity (`reserve_in_usd`), 24h volume, buy/sell transaction counts,
   FDV, pool creation time, DEX and base-token mint.
 - **CoinGecko REST** — `GET /search/trending` and `/coins/markets` are
-  wired in the client for market context (roadmap: category context for
-  each surviving token).
+  wired in the client for market context.
 - With the complimentary **Analyst key** claimed for this hackathon
-  (active until 31 Dec 2026), the same client switches CoinGecko REST
-  calls to the Pro host (`pro-api.coingecko.com`, header
-  `x-cg-pro-api-key`) for higher rate limits; onchain screening runs on
-  the GeckoTerminal endpoints above. Roadmap on the Pro plan: onchain
-  megafilter screening and token top-holder concentration.
+  (active until 31 Dec 2026), the client uses the Pro host
+  (`pro-api.coingecko.com`, header `x-cg-pro-api-key`) for:
+  - `GET /onchain/pools/megafilter` — server-side discovery of young
+    Solana pools already clearing liquidity/activity floors, merged and
+    deduped with the new-pools feed;
+  - `GET /onchain/networks/solana/tokens/{address}/top_holders` —
+    top-1/top-10 holder concentration, worth 20 of the 100 score points
+    when CoinGecko has holder data for the token;
+  - pool-by-address re-checks for survival tracking (public
+    GeckoTerminal fallback if Pro is unavailable).
 - Data is attributed to CoinGecko in every brief, per the attribution
   guide. API keys are read from the environment / a local `.env` only —
   never committed (`.env` is gitignored; see `.env.example`).
@@ -56,8 +60,13 @@ agent/
   rules.py      hard-drop rules + 0–100 scoring with a reason trail
   briefing.py   Markdown + JSON brief writer (sources named per figure)
 data/sample/    captured live snapshot for fully-offline runs
+data/pool_history.json  local PASS/WATCH history for survival re-checks
 output/         brief.md / brief.json from the latest run
+docs/           brief screenshot from a real live run
+DEMO_SCRIPT.md  ≤3-minute demo narration + shot list
 ```
+
+![Long-Tail Scout live brief](docs/brief-screenshot.svg)
 
 No dependencies: Python 3.11+ standard library only, so a judge can run
 it straight from this README.
@@ -86,37 +95,44 @@ python3 agent/scout.py # the key is loaded from .env automatically
 Output lands in `output/brief.md` (human-readable) and
 `output/brief.json` (machine-readable, full reason trail).
 
-## What works now (verified 2026-12-08)
+## What works now (verified 2026-12-14)
 
-- Live end-to-end run on 2026-12-08 (13:05 UTC; the brief from this
-  exact run is in `output/`): fetched **40 fresh Solana pools** (both
-  pages served **live**, not cache), verified all 40 candidate mints
-  on-chain via Solana RPC, screened them — **0 pass, 3 watch,
-  37 dropped** — and wrote `output/brief.md` + `brief.json`.
-  36 of the 37 drops failed the $10k liquidity floor within minutes of
-  pool creation, which is exactly the long-tail problem this agent
-  exists to surface. The three survivors (ROOJNG/SOL, score 47.8;
-  CASH/SOL, 42.9; SPACEDOG/SOL, 35.8) each earned the full 20
-  authority points: mint and freeze authorities read **renounced**
-  directly from the mint accounts.
+- Live end-to-end run on 2026-12-14 (03:35 UTC; the brief from this
+  exact run is in `output/`): **56 deduped Solana pools screened —
+  3 pass, 20 watch, 33 dropped**. Discovery merged 37 pools from the
+  public new-pools pages with 19 additional pools from the Analyst/Pro
+  **megafilter**; every source in the brief was served live.
+- Top PASS results: WEIGHTS/SOL 60.8 (liquidity $97.9k), NBR/SOL 59.2
+  ($90.1k), WEIGHTS/SOL 58.0 ($70.3k) — each with mint and freeze
+  authorities read as renounced directly from the mint account.
+- **Top-holder concentration is wired into scoring** via the Pro
+  `top_holders` endpoint. Honest caveat from the live run: CoinGecko
+  returned an empty holder list for these minutes-old tokens, so the
+  brief records “no holders yet” and awards no concentration points
+  instead of inventing a distribution. The scoring path is unit-tested
+  with a populated payload.
+- **Pool-survival tracking works across runs:** PASS/WATCH pools are
+  stored in `data/pool_history.json` and re-checked on later runs. The
+  14 Dec brief re-checked 8 earlier pools — e.g. SPACEDOG/SOL survived
+  ($12.7k → $20.1k since 8 Dec), while ROOJNG/SOL and CASH/SOL had
+  their liquidity gone.
 - Sample terminal output from that run:
 
   ```
   $ python3 agent/scout.py
-  screened=40 pass=0 watch=3 drop=37
+  screened=56 pass=3 watch=20 drop=33
   brief -> output/brief.md
+  survival_rechecked=8
   ```
 
-- On-chain verification confirmed against real mints (supply and
-  renounced mint/freeze authorities read correctly for Token-2022
-  mints), with RPC retry/backoff and an honest "check unavailable"
-  state — the brief never claims "renounced" without data.
-- Offline mode reproduces a run from the bundled live snapshot
-  (`--offline-sample`, verified in a clean environment).
-- The claimed **Analyst key** is configured (local `.env` only) and the
-  client is verified to select the Pro host when it is present.
-- **Demo video:** `demo.mp4` in this project — a narrated walkthrough
-  of a real end-to-end run (no mock data).
+- Offline mode reproduces a run from the bundled snapshot
+  (`--offline-sample`, verified 2026-12-14: 20 screened, 0 pass,
+  2 watch, 18 dropped; mint checks still use Solana RPC).
+- The claimed **Analyst key** is configured (local `.env` only) and was
+  verified live against the Pro megafilter, top-holders, and pool
+  endpoints. The key is never committed.
+- **Demo video:** https://www.youtube.com/watch?v=2MAxJBqEASE
+  (Unlisted, 2:09, narrated). Script: `DEMO_SCRIPT.md`.
 
 ## Status & remaining steps
 
@@ -124,20 +140,20 @@ Output lands in `output/brief.md` (human-readable) and
   free until 31 Dec 2026); key lives only in a local, gitignored
   `.env`.
 - ✅ Public GitHub repo published; agent runs live end-to-end; demo
-  video recorded.
-- **Remaining (account-holder only):** upload `demo.mp4` (YouTube/Loom)
-  for the submission's video link, and submit the project on
+  video uploaded; Pro megafilter, holder-concentration scoring, and
+  pool-survival tracking implemented.
+- **Remaining (account-holder only):** submit the project on
   **Superteam Earn** before **15 Dec 2026, 23:59 UTC** from the
-  holder's Earn account. Draft submission answers: `SUBMISSION.md`.
-- Roadmap: Pro onchain megafilter screening, top-holder concentration
-  in the score, pool survival tracking (re-check yesterday's pools),
-  and a scheduled daily-brief mode.
+  holder's Earn account. Ready-to-paste answers: `SUBMISSION.md`.
+- Roadmap: scheduled daily-brief mode and category context per token.
 
 ## Scoring summary
 
 Hard drops: liquidity < $10,000 · fewer than 25 transactions in 24h.
-Score (100): liquidity 30 · activity 25 · authorities renounced 20 ·
-buy pressure 15 · pool age 10. PASS ≥ 55, otherwise WATCH; every point
+Score (100): liquidity 25 · activity 20 · authorities renounced 20 ·
+holder concentration 20 · buy pressure 10 · pool age 5. PASS ≥ 55,
+otherwise WATCH; a live mint/freeze authority or a ≥50% single holder
+caps the verdict at WATCH unless the score is at least 70. Every point
 is explained in the brief's "Why" line.
 
 _Not financial advice. Screening output only._

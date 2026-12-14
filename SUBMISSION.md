@@ -10,10 +10,10 @@ account holder's Earn sign-in.
 - **Live link:** https://github.com/kalovanta/long-tail-scout
   The project is a runnable agent (Python 3.11+, stdlib only), not a
   hosted web app: the repo *is* the live artifact. It contains the full
-  source, a bundled offline snapshot, and `output/brief.md` /
-  `output/brief.json` produced by a real live run on 2026-12-08
-  (13:05 UTC). A judge can clone it and reproduce a run from the
-  README in under a minute.
+  source, a bundled offline snapshot, a screenshot of a real brief, and
+  `output/brief.md` / `output/brief.json` produced by a real live run
+  on 2026-12-14 (03:35 UTC). A judge can clone it and reproduce a run
+  from the README in under a minute.
 - **GitHub repo:** https://github.com/kalovanta/long-tail-scout (public)
 - **Demo video:** https://www.youtube.com/watch?v=2MAxJBqEASE
   (Unlisted, 2 min 09 s, narrated — uploaded 2026-12-08 to the
@@ -34,22 +34,27 @@ look?" — in about 30 seconds, with receipts.
 
 ## How CoinGecko data drives it
 
-CoinGecko's onchain data (GeckoTerminal endpoints) is the agent's only
-market data source and drives every screening decision:
+CoinGecko data is the agent's only market data source and drives every
+screening decision:
 
-- `GET /networks/solana/new_pools` supplies every pool screened:
-  price, liquidity (`reserve_in_usd`), 24h volume, buy/sell
-  transaction counts, FDV, pool creation time, DEX, and base-token
-  mint.
-- Hard rules and the 0–100 score are computed *only* from these
-  fields (liquidity 30 pts, activity 25, buy pressure 15, age 10).
-- The client also wires CoinGecko REST (`/search/trending`,
-  `/coins/markets`) and, with the hackathon's complimentary Analyst
-  key, switches REST calls to the Pro host
-  (`pro-api.coingecko.com`, `x-cg-pro-api-key` header). The key is
-  configured locally (gitignored `.env`) and verified working.
-- Every brief attributes its data to CoinGecko and records, per
-  endpoint, whether the data was served live or from cache.
+- `GET /networks/solana/new_pools` (GeckoTerminal onchain) supplies the
+  wide net: price, liquidity (`reserve_in_usd`), 24h volume, buy/sell
+  transaction counts, FDV, pool creation time, DEX, and base-token mint.
+- With the hackathon's complimentary Analyst key, `GET
+  /onchain/pools/megafilter` on the Pro host adds young Solana pools
+  that already clear liquidity/activity floors server-side; results are
+  merged and deduped with the new-pools feed.
+- `GET /onchain/networks/solana/tokens/{address}/top_holders` feeds
+  top-1/top-10 holder concentration into the score (20 of 100 points).
+  When CoinGecko has no holder data yet for a minutes-old token, the
+  brief says so and awards no points rather than inventing a number.
+- Pool-by-address re-checks power survival tracking: earlier PASS/WATCH
+  pools are revisited on later runs and reported as survived, weakened,
+  or liquidity gone.
+- Hard rules and the 0–100 score are computed only from these fields
+  plus the on-chain authority check below. Every brief attributes its
+  data to CoinGecko and records, per endpoint, whether data was served
+  live or from cache. The API key lives only in a gitignored `.env`.
 
 ## How Solana is integrated
 
@@ -63,23 +68,26 @@ market data source and drives every screening decision:
   never claims "renounced" without having read it from the chain —
   in the 2026-12-08 live run, all 40 mints were verified this way.
 
-## Evidence — live run, 2026-12-08 13:05 UTC
+## Evidence — live run, 2026-12-14 03:35 UTC
 
 ```
 $ python3 agent/scout.py
-screened=40 pass=0 watch=3 drop=37
+screened=56 pass=3 watch=20 drop=33
 brief -> output/brief.md
+survival_rechecked=8
 ```
 
-- 40 fresh pools fetched (both pages served **live**), 40 mints
-  verified on-chain.
-- 37 dropped — 36 failed the $10,000 liquidity floor within minutes
-  of launch; 1 failed the 25-transactions floor.
-- Watch list: ROOJNG/SOL 47.8 (liquidity $78.4k), CASH/SOL 42.9
-  ($21.6k), SPACEDOG/SOL 35.8 ($12.7k) — all with mint + freeze
-  authorities renounced, read from the mint accounts.
-- Zero passed the full bar (≥55) in this run. The agent reports that
-  plainly rather than inflating results — the honesty is the product.
+- 56 deduped pools: 37 from the public new-pools feed plus 19 added by
+  the Analyst/Pro megafilter; all 34 recorded sources served live.
+- PASS: WEIGHTS/SOL 60.8 (liquidity $97.9k, 2,503 tx), NBR/SOL 59.2
+  ($90.1k, 2,500 tx), WEIGHTS/SOL 58.0 ($70.3k, 2,088 tx) — mint and
+  freeze authorities renounced, read from the mint accounts.
+- Survival re-checks of 8 earlier pools: SPACEDOG/SOL survived
+  ($12.7k on 8 Dec → $20.1k), while ROOJNG/SOL ($78.4k → ~$0) and
+  CASH/SOL ($21.6k → ~$0) had their liquidity gone — exactly the
+  long-tail risk this agent exists to surface.
+- Offline snapshot run also verified the same day (20 screened,
+  0 pass, 2 watch, 18 dropped).
 
 ## Demo video — already produced (no phone recording needed)
 
@@ -103,7 +111,8 @@ video file itself is the deliverable.
 
 1. ~~Upload `demo.mp4` to YouTube~~ — DONE 2026-12-08:
    https://www.youtube.com/watch?v=2MAxJBqEASE (Unlisted).
-2. ~~Push the final package to GitHub~~ — DONE 2026-12-08
-   (commit 98881e4 on main; this SUBMISSION.md update follows).
+2. ~~Push the final package to GitHub~~ — DONE (public repo;
+   14 Dec refresh adds Pro megafilter, holder-concentration scoring,
+   survival tracking, fresh brief, and screenshot).
 3. Submit on Superteam Earn before **15 Dec 2026, 23:59 UTC** using
    the answers above, from the holder's Earn account.

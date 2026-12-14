@@ -18,7 +18,7 @@ def _usd(x):
     return f"${x:,.2f}"
 
 
-def write_briefing(results, out_md, out_json, sources):
+def write_briefing(results, out_md, out_json, sources, survival=None):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     passed = [r for r in results if r["verdict"] == "PASS"]
     watch = [r for r in results if r["verdict"] == "WATCH"]
@@ -55,6 +55,13 @@ def write_briefing(results, out_md, out_json, sources):
                 lines.append(
                     f"- Mint `{mi.get('address', '?')}`: on-chain check unavailable"
                     f" ({mi.get('error', 'not a token mint')}) — not scored as renounced")
+            holders = m.get("holder_concentration") or {}
+            if holders.get("holders_returned"):
+                lines.append(
+                    f"- Holder concentration: top holder "
+                    f"{holders.get('top1_pct', 0):.1f}%, top 10 "
+                    f"{holders.get('top10_pct', 0):.1f}% "
+                    f"(CoinGecko Pro top_holders)")
             lines.append("- Why: " + "; ".join(r["reasons"]))
             lines.append("")
     lines += ["## 🗑 Dropped (first failing rule)"]
@@ -62,11 +69,27 @@ def write_briefing(results, out_md, out_json, sources):
         lines.append("_None this run._")
     for r in dropped:
         lines.append(f"- {r['metrics']['pool']}: {r['reasons'][0]}")
+    survival = survival or []
+    lines += ["", "## Pool survival since earlier runs"]
+    if not survival:
+        lines.append("_No earlier PASS/WATCH pool was due for re-check this run._")
+    for item in survival:
+        lines.append(
+            f"- {item.get('pool')}: **{item.get('status')}** — liquidity "
+            f"{_usd(item.get('previous_liquidity_usd'))} → "
+            f"{_usd(item.get('current_liquidity_usd'))} "
+            f"({item.get('liquidity_retention_pct', 0):.0f}% retained; "
+            f"first seen {item.get('first_seen')}, re-checked "
+            f"{item.get('checked_at')})")
     lines += [
         "",
         "## Sources",
         "- Pool data: CoinGecko onchain (GeckoTerminal) `GET /networks/solana/new_pools`"
         " — data by CoinGecko.",
+        "- Advanced discovery (Analyst/Pro): CoinGecko `GET /onchain/pools/megafilter`.",
+        "- Holder concentration (Analyst/Pro): CoinGecko "
+        "`GET /onchain/networks/solana/tokens/{address}/top_holders`.",
+        "- Survival re-checks: CoinGecko onchain pool-by-address endpoint.",
         "- Mint authorities & supply: Solana mainnet RPC `getAccountInfo`.",
     ]
     for url, how in sources.items():
@@ -75,5 +98,7 @@ def write_briefing(results, out_md, out_json, sources):
     with open(out_md, "w") as f:
         f.write("\n".join(lines))
     with open(out_json, "w") as f:
-        json.dump({"generated_at": now, "results": results}, f, indent=2, default=str)
+        json.dump({"generated_at": now, "results": results,
+                   "survival": survival, "sources": sources},
+                  f, indent=2, default=str)
     return {"pass": len(passed), "watch": len(watch), "drop": len(dropped)}

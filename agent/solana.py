@@ -49,6 +49,10 @@ def get_mint_info(address: str, timeout=20):
             if e.code not in (429, 500, 502, 503) or attempt == 2:
                 raise
             time.sleep(1.5 * (attempt + 1))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                raise
+            time.sleep(1.5 * (attempt + 1))
     value = (resp.get("result") or {}).get("value")
     if not value:
         return {"address": address, "found": False}

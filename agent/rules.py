@@ -12,12 +12,15 @@ MIN_LIQUIDITY_USD = 10_000      # below this, a pool is untradeable in size
 MIN_TX_24H = 25                 # dead pools are not opportunities
 MAX_TOP_POOL_SHARE = 1.01       # placeholder guard (kept for rule table)
 
-# Scoring weights (max 100)
-W_LIQUIDITY = 30
-W_ACTIVITY = 25
-W_BUY_PRESSURE = 15
-W_AGE = 10
+# Scoring weights (max 100). Holder concentration is a first-class
+# component when the Analyst/Pro top-holders endpoint is available;
+# without that data it earns no points rather than an invented neutral.
+W_LIQUIDITY = 25
+W_ACTIVITY = 20
+W_BUY_PRESSURE = 10
+W_AGE = 5
 W_AUTHORITIES = 20
+W_HOLDER_CONCENTRATION = 20
 
 
 def _f(x, default=0.0):
@@ -38,8 +41,23 @@ def pool_age_hours(created_iso, now=None):
     return max(0.0, (now - dt).total_seconds() / 3600.0)
 
 
-def screen_pool(pool, mint_info=None, min_liquidity=MIN_LIQUIDITY_USD,
-                min_tx=MIN_TX_24H):
+def holder_concentration(payload):
+    """Summarise a CoinGecko top-holders payload deterministically."""
+    holders = (((payload or {}).get("data") or {}).get("attributes") or {}).get("holders") or []
+    percentages = sorted((_f(h.get("percentage")) for h in holders), reverse=True)
+    if not percentages:
+        return {"holders_returned": 0, "top1_pct": None, "top10_pct": None,
+                "source": "CoinGecko Pro GET /onchain/networks/solana/tokens/{address}/top_holders"}
+    return {
+        "holders_returned": len(percentages),
+        "top1_pct": round(percentages[0], 4),
+        "top10_pct": round(sum(percentages[:10]), 4),
+        "source": "CoinGecko Pro GET /onchain/networks/solana/tokens/{address}/top_holders",
+    }
+
+
+def screen_pool(pool, mint_info=None, holder_info=None,
+                min_liquidity=MIN_LIQUIDITY_USD, min_tx=MIN_TX_24H):
     """Return (verdict, score, reasons, metrics).
 
     verdict: 'PASS' | 'WATCH' | 'DROP'
@@ -107,8 +125,27 @@ def screen_pool(pool, mint_info=None, min_liquidity=MIN_LIQUIDITY_USD,
         reasons.append(f"authorities renounced score (+{auth_pts})")
     else:
         reasons.append("mint authority check unavailable (RPC)")
+    if holder_info and holder_info.get("holders_returned"):
+        top10 = _f(holder_info.get("top10_pct"))
+        top1 = _f(holder_info.get("top1_pct"))
+        # Full points at <=20% top-10 ownership, zero at >=80%.
+        holder_pts = W_HOLDER_CONCENTRATION * max(
+            0.0, min(1.0, (80.0 - top10) / 60.0))
+        score += holder_pts
+        reasons.append(
+            f"top-10 holders {top10:.1f}% / top holder {top1:.1f}% "
+            f"(+{holder_pts:.0f})")
+        if top1 >= 50:
+            reasons.append("RISK: one holder controls at least 50% of supply")
+        metrics["holder_concentration"] = holder_info
+    elif holder_info:
+        reasons.append(
+            "holder concentration unavailable (CoinGecko returned no holders yet)")
+        metrics["holder_concentration"] = holder_info
+    else:
+        reasons.append("holder concentration unavailable (no Pro data)")
 
     verdict = "PASS" if score >= 55 else "WATCH"
-    if any(r.startswith("RISK: mint") for r in reasons) and score < 70:
+    if any(r.startswith("RISK:") for r in reasons) and score < 70:
         verdict = "WATCH"
     return verdict, round(score, 1), reasons, metrics
